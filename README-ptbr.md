@@ -8,6 +8,17 @@ Readme: [EN](README.md)
 
 Uma ferramenta de DNS sinkhole para BIND9/Named que bloqueia domínios maliciosos conhecidos redirecionando-os para `127.0.0.1`. Projetada para funcionar universalmente em **cPanel/WHM**, **HestiaPanel**, **DirectAdmin** e servidores **Debian/Ubuntu** ou **RHEL/AlmaLinux** puros, automatiza a proteção contra DNS spoofing e DNS hijacking com patching inteligente compatível com views, backups automáticos e reloads sem downtime.
 
+
+## Início rápido
+
+```bash
+git clone https://github.com/sr00t3d/bindfilter.git
+cd bindfilter && chmod +x bind_filter.sh
+./bind_filter.sh -r --dry-run   # simula a instalação completa sem alterar nada
+```
+
+Todos os comandos e opções estão abaixo.
+
 ---
 
 ## 🚀 Funcionalidades (v2.1.0)
