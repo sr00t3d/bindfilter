@@ -8,6 +8,16 @@ Readme: [BR](README-ptbr.md)
 
 A powerful DNS sinkhole tool for BIND9/Named that blocks known malicious domains by routing them to `127.0.0.1`. Designed to work universally across **cPanel/WHM**, **HestiaPanel**, **DirectAdmin**, and plain **Debian/Ubuntu** or **RHEL/AlmaLinux** servers, it automates protection against DNS spoofing and DNS hijacking with view-aware config patching, automatic backups, and zero-downtime reloads.
 
+## Quick start
+
+```bash
+git clone https://github.com/sr00t3d/bindfilter.git
+cd bindfilter && chmod +x bind_filter.sh
+./bind_filter.sh -r --dry-run   # simulate the full install without changing anything
+```
+
+All commands and options are listed below.
+
 ---
 
 ## 🚀 Features (v2.1.0)
